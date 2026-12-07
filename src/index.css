@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+
+  --color-forest-950: #12352D;
+  --color-forest-900: #173F35;
+  --color-forest-800: #1E4E42;
+  --color-forest-700: #296354;
+  --color-forest-100: #E5EFEA;
+  --color-forest-50: #F2F7F4;
+
+  --color-sage-500: #7B9074;
+  --color-sage-400: #A8B9A0;
+  --color-sage-300: #C2D0BB;
+  --color-sage-200: #DCE5D8;
+  --color-sage-100: #EEF3EB;
+
+  --color-cream-100: #EFEFE8;
+  --color-cream-50: #F7F7F2;
+
+  --color-charcoal-900: #202923;
+  --color-charcoal-700: #414B44;
+  --color-muted-600: #5E6761;
+  --color-muted-500: #777F79;
+
+  --color-border-light: #E8EBE5;
+  --color-border-strong: #D5DBD0;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: var(--font-sans);
+    background-color: #F7F7F2;
+    color: #202923;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background-color: #F7F7F2;
+    color: #202923;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-offset: 2px;
+  }
+
+  /* Custom subtle scrollbars for horizontal date strips */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
